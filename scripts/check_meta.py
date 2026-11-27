@@ -7,7 +7,7 @@ pa ih je Google tretirao kao duplikate Zoho teksta.
 
 Pokretanje: python3 scripts/check_meta.py   (exit 1 = greska)
 """
-import glob, html, os, re, sys
+import glob, html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://bixie.ba"
@@ -53,6 +53,12 @@ def main():
             warnings.append(f"{rel}: description {len(desc)} znakova")
         if rel.startswith("/blog/posts/") and ogt and ogt.lower() != title.lower():
             errors.append(f"{rel}: og:title != title")
+        for blob in re.findall(r'<script type="application/ld\+json">(.*?)</script>', head, re.S):
+            try:
+                json.loads(blob)
+            except ValueError:
+                errors.append(f"{rel}: neispravan JSON-LD")
+                break
         if re.search(r'content="[^"\n]*"[^>\n]*"\s*>', head):
             errors.append(f"{rel}: pokvaren meta tag (sirovi navodnik)")
     for w in warnings:
