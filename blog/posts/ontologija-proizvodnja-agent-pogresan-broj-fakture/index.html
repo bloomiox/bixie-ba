@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Ontologija u fabrici: zašto agent pogriješi broj fakture — BIXIE</title>
+<meta property="og:title" content="Ontologija u fabrici: zašto agent pogriješi broj fakture — BIXIE">
+<meta property="og:description" content="Agent za ulazne račune ne pada na tekstu — pada na tome što ista cijev ima četiri naziva, dvije jedinice mjere i tri šifre. Ontologija i semantički sloj su ono što to rješava.">
+<meta property="og:url" content="https://bixie.ba/blog/posts/ontologija-proizvodnja-agent-pogresan-broj-fakture">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BIXIE">
+<meta property="og:image" content="https://bixie.ba/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ontologija u fabrici: zašto agent pogriješi broj fakture — BIXIE">
+<meta name="twitter:description" content="Agent za ulazne račune ne pada na tekstu — pada na tome što ista cijev ima četiri naziva, dvije jedinice mjere i tri šifre. Ontologija i semantički sloj su ono što to rješava.">
+<meta name="twitter:image" content="https://bixie.ba/og-image.png">
+<meta name="description" content="Agent za ulazne račune ne pada na tekstu — pada na tome što ista cijev ima četiri naziva, dvije jedinice mjere i tri šifre. Ontologija i semantički sloj su ono što to rješava." />
+<link rel="canonical" href="https://bixie.ba/blog/posts/ontologija-proizvodnja-agent-pogresan-broj-fakture">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" hreflang="bs" href="https://bixie.ba/blog/posts/ontologija-proizvodnja-agent-pogresan-broj-fakture">
+<link rel="alternate" hreflang="x-default" href="https://bixie.ba/blog/posts/ontologija-proizvodnja-agent-pogresan-broj-fakture">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: { accent: '#00736a', 'accent-dark': '#005c54', surface: '#0f172a', card: '#1a1f2e', border: '#1e293b', muted: '#64748b', teal: { 400: '#00a396', 500: '#008a7f', 600: '#00736a', 700: '#005c54' } },
+      fontFamily: { sans: ['Inter', 'sans-serif'] }
+    }
+  }
+}
+</script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0a0f1c; color: #e2e8f0; font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:22px;height:2px;background:#5b6f99;border-radius:1px;transition:all .2s}
+.mobile-menu{display:none;border-top:1px solid rgba(30,41,59,0.4);padding:16px 24px 24px;background:var(--bg-root)}
+@media(max-width:768px){.hamburger{display:flex}.nav-links{display:none}.mobile-menu.open{display:block}}
+.mobile-label { font-size: 13px; font-weight: 600; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+.blog-content h2 { font-size: 1.75rem; font-weight: 600; color: #f0f2f4; margin-top: 2.5rem; margin-bottom: 1rem; letter-spacing: -0.3px; }
+.blog-content h3 { font-size: 1.35rem; font-weight: 600; color: #f0f2f4; margin-top: 2rem; margin-bottom: 0.75rem; }
+.blog-content p { font-size: 1rem; line-height: 1.75; color: #9ca3af; margin-bottom: 1.25rem; }
+.blog-content ul { list-style: disc; padding-left: 1.5rem; margin-bottom: 1.25rem; }
+.blog-content ul li { font-size: 1rem; line-height: 1.75; color: #9ca3af; margin-bottom: 0.5rem; }
+.blog-content strong { color: #e2e8f0; }
+.blog-content a { color: #00736a; text-decoration: underline; }
+.blog-content .tag { display: inline-block; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 999px; border: 1px solid; width: fit-content; color: #00736a; border-color: rgba(94,106,210,0.3); background: rgba(0,115,106,0.08); margin-bottom: 8px; }
+#mobileMenu{position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);overflow-y:auto;-webkit-overflow-scrolling:touch;background:#0a0f1c;border-bottom:1px solid rgba(30,41,59,.6);box-shadow:0 24px 48px rgba(0,0,0,.45);z-index:60}</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WRGFE5K9G4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-WRGFE5K9G4");</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","jhp3l0sl3y");</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Ontologija u fabrici: zašto agent pogriješi broj fakture — BIXIE",
+  "description": "Agent za ulazne račune ne pada na tekstu — pada na tome što ista cijev ima četiri naziva, dvije jedinice mjere i tri šifre. Ontologija i semantički sloj su ono što to rješava.",
+  "url": "https://bixie.ba/blog/posts/ontologija-proizvodnja-agent-pogresan-broj-fakture",
+  "datePublished": "2026-11-27",
+  "dateModified": "2026-11-27",
+  "image": "https://bixie.ba/og-image.png",
+  "author": {
+    "@type": "Organization",
+    "name": "BIXIE",
+    "url": "https://bixie.ba"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "BIXIE",
+    "url": "https://bixie.ba",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://bixie.ba/og-image.png"
+    }
+  },
+  "inLanguage": "bs"
+}
+</script>
+</head>
+<body>
+<nav class="sticky top-0 z-50 border-b border-gray-800/50 bg-[#0a0f1c]/95 backdrop-blur-xl">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+  <a href="/" class="flex items-center gap-3"><img src="/images/logo/bixie-logo.png" alt="BIXIE" style="height:32px"></a>
+  <div class="hidden md:flex items-center gap-6">
+    <div class="relative group">
+      <a href="/services/crm" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">CRM ▾</a>
+      <div class="absolute top-full left-0 mt-2 w-56 bg-[#1a1f2e] border border-gray-800 rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 py-2">
+        <a href="/services/crm" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Pregled</a>
+        <a href="/services/crm#bitrix24" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Bitrix24</a>
+        <a href="/services/crm#zoho" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Zoho CRM</a>
+        <a href="/services/crm#pipedrive" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Pipedrive</a>
+        <a href="/services/crm#hubspot" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">HubSpot</a>
+        <a href="/services/crm#salesforce" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Salesforce</a>
+      </div>
+    </div>
+    <div class="relative group">
+      <a href="/services/ai-agents" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">AI ▾</a>
+      <div class="absolute top-full left-0 mt-2 w-56 bg-[#1a1f2e] border border-gray-800 rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 py-2">
+        <a href="/services/ai-agents" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">AI Agenti & Automatizacija</a><a href="/services/ai-servisi" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">AI Servisi — kompletna implementacija</a><a href="/ai-audit" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Besplatna AI procjena</a>
+        <a href="/ai-bootcamp" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">AI Bootcamp za firme</a>
+        <a href="/services/ai-agents#licence" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">AI Licence</a>
+        <a href="/open-source-infra" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Open Source Infrastruktura</a>
+      </div>
+    </div>
+    <div class="relative group">
+      <a href="/services" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">Usluge ▾</a>
+      <div class="absolute top-full left-0 mt-2 w-56 bg-[#1a1f2e] border border-gray-800 rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 py-2">
+        <a href="/services" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Pregled svih usluga</a>
+        <a href="/services/crm" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">CRM Rješenja</a>
+        <a href="/services/ai-agents" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">AI Agenti</a>
+        <a href="/services/rpa" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">RPA Automatizacija</a>
+        <a href="/open-source-infra" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Open Source Infrastruktura</a>
+        <a href="/ai-providers" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">AI Licence</a>
+        <a href="/services/digital-transformation" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Digitalna Transformacija</a>
+      </div>
+    </div>
+    <a href="/ai-providers" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">Licence</a>
+    <a href="/about" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">O nama</a><a href="/karijera" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">Karijera</a>
+    <a href="/blog" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">Blog</a>
+    <a href="/contact" class="bg-[#00736a] hover:bg-[#008a7f] text-white px-5 py-2 rounded-lg text-sm font-medium transition-all hover:scale-95">Zatražite ponudu</a>
+  </div>
+  <button class="hamburger md:hidden" onclick="toggleMobile()"><span></span><span></span><span></span></button>
+</div>
+<div id="mobileMenu" class="mobile-menu">
+<div class="mobile-label">CRM</div>
+<a href="/services/crm" class="block py-2 text-sm text-gray-400 hover:text-white">Pregled CRM usluga</a>
+<a href="/services/crm#bitrix24" class="block py-2 text-sm text-gray-400 hover:text-white">Bitrix24</a>
+<a href="/services/crm#zoho" class="block py-2 text-sm text-gray-400 hover:text-white">Zoho CRM</a>
+<a href="/services/crm#pipedrive" class="block py-2 text-sm text-gray-400 hover:text-white">Pipedrive</a>
+<a href="/services/crm#hubspot" class="block py-2 text-sm text-gray-400 hover:text-white">HubSpot</a>
+<a href="/services/crm#salesforce" class="block py-2 text-sm text-gray-400 hover:text-white">Salesforce</a>
+<div class="mobile-label mt-3">AI</div>
+<a href="/services/ai-agents" class="block py-2 text-sm text-gray-400 hover:text-white">AI Agenti i Automatizacija</a><a href="/services/ai-servisi" class="block py-2 text-sm text-gray-400 hover:text-white">AI Servisi — kompletna implementacija</a><a href="/ai-audit" class="block py-2 text-sm text-gray-400 hover:text-white">Besplatna AI procjena</a>
+<a href="/ai-bootcamp" class="block py-2 text-sm text-gray-400 hover:text-white">AI Bootcamp za firme</a>
+<a href="/services/ai-agents#licence" class="block py-2 text-sm text-gray-400 hover:text-white">AI Licence</a>
+<a href="/open-source-infra" class="block py-2 text-sm text-gray-400 hover:text-white">Open Source Infrastruktura</a>
+<a href="/services" class="block py-2 mt-2 text-sm text-gray-400 hover:text-white">Sve usluge</a>
+<a href="/about" class="block py-2 text-sm text-gray-400 hover:text-white">O nama</a><a href="/karijera" class="block py-2 text-sm text-gray-400 hover:text-white">Karijera</a>
+<a href="/blog" class="block py-2 text-sm text-gray-400 hover:text-white">Blog</a>
+<a href="/contact" class="block mt-3 bg-[#00736a] text-white px-5 py-3 rounded-lg text-sm font-medium text-center">Zatražite ponudu</a>
+</div>
+</nav>
+
+<section class="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+<a href="/blog" class="text-gray-500 hover:text-white text-sm mb-6 inline-block transition-colors">← Nazad na blog</a>
+<div class="mb-8">
+<span class="tag">AI u praksi</span>
+<h1 style="font-size:2rem;font-weight:600;color:#f0f2f4;letter-spacing:-0.5px;line-height:1.2;margin-top:12px;margin-bottom:8px">Ontologija u fabrici: zašto agent pogriješi broj fakture</h1>
+<div class="text-sm" style="color:#4b5563">27. Novembar 2026 · BIXIE Team · 5 min čitanja</div>
+</div>
+<div class="blog-content">
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Ontologija u fabrici: zašto agent pogriješi broj fakture</h2>
+<p class="text-gray-300 mb-4">Faktura stigne ujutro. Na njoj piše `ALU CIJ 40/2 6000`. U sistemu materijala ista stvar se zove `Aluminijska cijev 40x2 mm, dužina 6 m`. U skladištu je vode kao `CIJ-AL-40-2`, a dobavljač je u katalogu ima pod svojim kodom `100234-6`.</p>
+<p class="text-gray-300 mb-4">Četiri naziva, jedan predmet.</p>
+<p class="text-gray-300 mb-4">Agent koji čita fakturu jezički je sposoban sve to pročitati. Ali nije dužan znati da su to ista stvar — i tu počinje problem. Model koji "razumije tekst" popunit će polja uvjerljivo, pogoditi količinu od 24 i jedinicu "kom", iako je na fakturi 24 metra. Greška ide dalje: u cijenu, u zalihe, u obračun. Niko je ne vidi dok neko u proizvodnji ne traži cijev koje nema.</p>
+<p class="text-gray-300 mb-4">To nije greška modela. To je greška odsutnog semantičkog sloja.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Šta ontologija jeste, a šta nije</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4">Ontologija nije baza podataka i nije šema. To je popis onoga što u poslu postoji i kako je povezano: artikal, dobavljač, jedinica mjere, račun, stavka računa, narudžbenica, skladište, centar troška, rok plaćanja. Svaki od tih pojmova ima svoja pravila — šta ga čini jedinstvenim, šta smije biti prazno, s čim se povezuje.</p>
+<p class="text-gray-300 mb-4">Semantički sloj je ono što ontologiju spaja sa stvarnim sistemima. On prevodi `ALU CIJ 40/2 6000` u `CIJ-AL-40-2` i zna da je u pitanju dužina, ne komad. Zna i da "kašnjenje" u jednoj firmi znači datum knjiženja, a u drugoj datum prijema robe — i da to dvoje daje različite brojeve u izvještaju.</p>
+<p class="text-gray-300 mb-4">Bez tog sloja, agent radi ono što bi radio novi referent bez uvoda u posao: čita pažljivo, zaključuje logično i griješi sistematski.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Gdje tačno puca</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4"><strong>Sinonimi.</strong> Isti materijal ima naziv u ERP-u, naziv u katalogu dobavljača, skraćenicu u skladištu i žargon u proizvodnji. Bez rječnika mapiranja, agent bira prvi sličan string.</p>
+<p class="text-gray-300 mb-4"><strong>Jedinice.</strong> Metar, komad, paket, rola, paleta. Isti artikal dolazi u dvije jedinice, a cijena je uvijek po jednoj. Ako agent ne zna koju jedinicu sistem očekuje, iznos je pogrešan iako je tekst tačno pročitan.</p>
+<p class="text-gray-300 mb-4"><strong>Statusi.</strong> "Otvoren", "u obradi", "odobren", "odobren s primjedbom", "zatvoren". Pet riječi, a u bazi dvanaest šifri i tri različita procesa iza njih. Model bira po značenju, a proces traži po šifri.</p>
+<p class="text-gray-300 mb-4"><strong>Vrijeme.</strong> Datum dokumenta, datum prijema, datum knjiženja, datum valute. Kad pitate "koliko kasnimo", odgovor zavisi od toga koji datum uzmete. Ako definicija nije zapisana, svako računa svoju.</p>
+<p class="text-gray-300 mb-4"><strong>Identitet.</strong> Isti dobavljač upisan tri puta: s d.o.o., bez d.o.o., sa starim matičnim brojem. Tri stanja, tri salda, jedan stvarni dug.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Kako se to gradi, bez velikog projekta</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4">Ne kreće se od "semantičkog sloja za cijelu firmu". Kreće se od jednog procesa koji boli — najčešće ulazni računi, jer tu se sve navedeno sretne na jednom dokumentu.</p>
+<p class="text-gray-300 mb-4">Četiri artefakta, po redu:</p>
+<p class="text-gray-300 mb-4"><strong>1. Rječnik pojmova.</strong> Šezdeset do sto pedeset termina iz tog procesa, sa definicijom u jednoj rečenici i naznakom ko je vlasnik pojma. Ne kopija šifrarnika — objašnjenje šta pojam znači u poslu.</p>
+<p class="text-gray-300 mb-4"><strong>2. Pravila identiteta.</strong> Šta čini artikal jedinstvenim, šta dobavljača, šta kupca. Kad su dva zapisa ista stvar, a kad nisu. Ovo je najdosadniji i najkorisniji dio.</p>
+<p class="text-gray-300 mb-4"><strong>3. Mapiranje izvora.</strong> Za svaki sistem: koje polje odgovara kojem pojmu, koja je jedinica, šta se dešava kad polje nedostaje. Ovo se piše jednom i živi u repozitoriju, ne u glavi.</p>
+<p class="text-gray-300 mb-4"><strong>4. Definicije mjera.</strong> "Kašnjenje", "potrošnja", "vrijednost zaliha", "prosječna cijena" — svaka sa formulom i izvorom. Ako dvije osobe računaju isto ime drugačije, jedna od dvije definicije je pogrešna ili su to dvije različite mjere.</p>
+<p class="text-gray-300 mb-4">Za jedan proces to je tri do šest sedmica rada, uglavnom s ljudima iz nabavke i računovodstva, ne s IT-om.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Kako rječnik izgleda u praksi</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4">Ne kao tabela sa tri stotine redova koju niko ne čita. Nego kao kratki zapisi koje referent može pročitati i reći "da, tako je". Primjer tri unosa:</p>
+<p class="text-gray-300 mb-4"><strong>Artikal</strong> — svaki materijal ili usluga koja se može naručiti, primiti i knjižiti. Jedinstven je po internoj šifri. Ima najmanje jednu jedinicu mjere i jednu važeću cijenu po jedinici. Ako se isti materijal nabavlja od dva dobavljača, to su dva dobavljačka zapisa i jedan artikal.</p>
+<p class="text-gray-300 mb-4"><strong>Dobavljač</strong> — pravno lice s kojim postoji poslovni odnos. Jedinstven je po matičnom broju. Zapisi bez matičnog broja, stariji od uvođenja sistema, vežu se na novi zapis po pravilu koje je neko potpisao — ne po sličnosti imena.</p>
+<p class="text-gray-300 mb-4"><strong>Stavka računa</strong> — jedan red fakture. Veže se na artikal ili ostaje nemapirana. Nikad se ne veže na dva artikla i nikad se ne "razdvaja" bez odobrenja.</p>
+<p class="text-gray-300 mb-4">Pravilo za prijem u rječnik: pojam bez vlasnika i bez definicije u jednoj rečenici ne ulazi. Ako se definicija ne može napisati u jednoj rečenici, pojam je vjerovatno dvije stvari pod jednim imenom — i to je prvo što treba razdvojiti.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Gdje sloj stoji u arhitekturi</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4">Najčešća greška je staviti semantiku u prompt. Prompt je mjesto gdje se opisuje ponašanje agenta — kako da pita, kako da odbije, kojim redom radi. Činjenice o artiklima i dobavljačima nisu ponašanje.</p>
+<p class="text-gray-300 mb-4">Sloj treba biti servis između sistema i agenta. Agent pošalje naziv sa fakture, servis vrati šifru, jedinicu i cijenu — ili vrati "nemam mapiranje". Prednost je praktična: rječnik se mijenja bez dodirivanja agenta, a prompt ostaje kratak i stabilan.</p>
+<p class="text-gray-300 mb-4">Ako se rječnik nađe u promptu, svaka nova šifra znači novu verziju agenta, novo testiranje i novi rizik. Nakon treće izmjene niko više ne zna šta je u produkciji.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Pravilo koje sve drži: agent ne prevodi slobodno</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4">Ključna promjena nije u modelu, nego u tome šta mu je dozvoljeno.</p>
+<p class="text-gray-300 mb-4">Agent dobija alat koji traži mapiranje. Ako `ALU CIJ 40/2 6000` postoji u rječniku — vraća šifru, jedinicu i cijenu. Ako ne postoji — agent staje i pita. Ne nagađa, ne bira najsličnije, ne popunjava "po osjećaju".</p>
+<p class="text-gray-300 mb-4">To izgleda kao ograničenje, a ustvari je jedina stvar koja proces čini pouzdanim. Model ostaje odličan u čitanju rukopisa, sažimanju i prepoznavanju da nešto nije u redu. A odluku o tome šta je predmet na fakturi prepušta rječniku koji je neko potpisao.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Kako se mjeri da li radi</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4">Tri broja, mjesečno: procenat stavki automatski mapiranih bez intervencije, broj ručnih korekcija po sto dokumenata i broj nejasnih pojmova po dokumentu. Kad prvi raste, a druga dva padaju, sloj radi. Kad sva tri stoje, rječnik je prestao pratiti posao.</p>
+<p class="text-gray-300 mb-4">Ontologija nije akademska vježba. To je razlika između agenta koji prepisuje fakture i agenta koji ih knjiži. Prvi štedi minute. Drugi mijenja proces — ali samo ako neko prije njega objasni šta je cijev, a šta metar.</p>
+</div>
+</section>
+
+<footer>
+<div class="max-w-6xl mx-auto" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;padding:48px 24px">
+<div><a href="/" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-size:16px;font-weight:600;color:#f0f2f4;margin-bottom:14px"><img src="/images/logo/bixie-logo.png" alt="BIXIE" style="height:28px"></a><p style="font-size:14px;color:#6b7280;line-height:1.6">CRM, AI Agenti i Digitalna Transformacija za vasu firmu.</p></div>
+<div><h4 style="color:#f0f2f4;font-size:14px;font-weight:600;margin-bottom:12px">Usluge</h4><a href="/services/crm" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">CRM Rjesenja</a><a href="/services/ai-agents" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">AI Agenti</a><a href="/services/digital-transformation" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">Digitalna Transformacija</a><a href="/services/rpa" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">RPA i Automatizacija</a><a href="/ai-providers" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">AI Licence</a></div>
+<div><h4 style="color:#f0f2f4;font-size:14px;font-weight:600;margin-bottom:12px">Kompanija</h4><a href="/about" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">O nama</a><a href="/karijera" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">Karijera</a><a href="/blog" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">Blog</a><a href="/contact" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">Kontakt</a><a href="/privacy" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">Privacy Policy</a><a href="/ai-politika" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">AI Politika</a></div>
+<div><h4 style="color:#f0f2f4;font-size:14px;font-weight:600;margin-bottom:12px">Kontakt</h4><p style="font-size:14px;color:#6b7280;margin-bottom:8px">hello@bixie.ba</p><p style="font-size:14px;color:#6b7280;margin-bottom:8px">033 922 622</p><p style="font-size:14px;color:#6b7280;line-height:1.6">Maglajska 1, 71000 Sarajevo</p></div>
+</div>
+<div style="border-top:1px solid #1e293b;padding:24px;text-align:center;font-size:14px;color:#4b5563">2026 BIXIE. All rights reserved.</div>
+</footer>
+
+<script>
+function toggleMobile() { document.getElementById("mobileMenu").classList.toggle("open"); }
+</script>
+</body>
+</html>
