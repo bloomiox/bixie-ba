@@ -41,6 +41,11 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://bixie.ba/services/sigurnost-ai</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://bixie.ba/ai-za-firme</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
