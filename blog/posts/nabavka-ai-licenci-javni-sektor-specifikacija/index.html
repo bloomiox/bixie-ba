@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Nabavka AI licenci u javnom sektoru: šta mora pisati u specifikaciji — BIXIE</title>
+<meta property="og:title" content="Nabavka AI licenci u javnom sektoru: šta mora pisati u specifikaciji — BIXIE">
+<meta property="og:description" content="Institucija ne kupuje model, nego uslugu sa garancijama. Kako napisati specifikaciju za AI licence da postupak bude zakonit i da ponude budu uporedive.">
+<meta property="og:url" content="https://bixie.ba/blog/posts/nabavka-ai-licenci-javni-sektor-specifikacija">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BIXIE">
+<meta property="og:image" content="https://bixie.ba/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nabavka AI licenci u javnom sektoru: šta mora pisati u specifikaciji — BIXIE">
+<meta name="twitter:description" content="Institucija ne kupuje model, nego uslugu sa garancijama. Kako napisati specifikaciju za AI licence da postupak bude zakonit i da ponude budu uporedive.">
+<meta name="twitter:image" content="https://bixie.ba/og-image.png">
+<meta name="description" content="Institucija ne kupuje model, nego uslugu sa garancijama. Kako napisati specifikaciju za AI licence da postupak bude zakonit i da ponude budu uporedive." />
+<link rel="canonical" href="https://bixie.ba/blog/posts/nabavka-ai-licenci-javni-sektor-specifikacija">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" hreflang="bs" href="https://bixie.ba/blog/posts/nabavka-ai-licenci-javni-sektor-specifikacija">
+<link rel="alternate" hreflang="x-default" href="https://bixie.ba/blog/posts/nabavka-ai-licenci-javni-sektor-specifikacija">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: { accent: '#00736a', 'accent-dark': '#005c54', surface: '#0f172a', card: '#1a1f2e', border: '#1e293b', muted: '#64748b', teal: { 400: '#00a396', 500: '#008a7f', 600: '#00736a', 700: '#005c54' } },
+      fontFamily: { sans: ['Inter', 'sans-serif'] }
+    }
+  }
+}
+</script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0a0f1c; color: #e2e8f0; font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:22px;height:2px;background:#5b6f99;border-radius:1px;transition:all .2s}
+.mobile-menu{display:none;border-top:1px solid rgba(30,41,59,0.4);padding:16px 24px 24px;background:var(--bg-root)}
+@media(max-width:768px){.hamburger{display:flex}.nav-links{display:none}.mobile-menu.open{display:block}}
+.mobile-label { font-size: 13px; font-weight: 600; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+.blog-content h2 { font-size: 1.75rem; font-weight: 600; color: #f0f2f4; margin-top: 2.5rem; margin-bottom: 1rem; letter-spacing: -0.3px; }
+.blog-content h3 { font-size: 1.35rem; font-weight: 600; color: #f0f2f4; margin-top: 2rem; margin-bottom: 0.75rem; }
+.blog-content p { font-size: 1rem; line-height: 1.75; color: #9ca3af; margin-bottom: 1.25rem; }
+.blog-content ul { list-style: disc; padding-left: 1.5rem; margin-bottom: 1.25rem; }
+.blog-content ul li { font-size: 1rem; line-height: 1.75; color: #9ca3af; margin-bottom: 0.5rem; }
+.blog-content strong { color: #e2e8f0; }
+.blog-content a { color: #00736a; text-decoration: underline; }
+.blog-content .tag { display: inline-block; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 999px; border: 1px solid; width: fit-content; color: #00736a; border-color: rgba(94,106,210,0.3); background: rgba(0,115,106,0.08); margin-bottom: 8px; }
+#mobileMenu{position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);overflow-y:auto;-webkit-overflow-scrolling:touch;background:#0a0f1c;border-bottom:1px solid rgba(30,41,59,.6);box-shadow:0 24px 48px rgba(0,0,0,.45);z-index:60}</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WRGFE5K9G4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-WRGFE5K9G4");</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","jhp3l0sl3y");</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Nabavka AI licenci u javnom sektoru: šta mora pisati u specifikaciji — BIXIE",
+  "description": "Institucija ne kupuje model, nego uslugu sa garancijama. Kako napisati specifikaciju za AI licence da postupak bude zakonit i da ponude budu uporedive.",
+  "url": "https://bixie.ba/blog/posts/nabavka-ai-licenci-javni-sektor-specifikacija",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "image": "https://bixie.ba/og-image.png",
+  "author": {
+    "@type": "Organization",
+    "name": "BIXIE",
+    "url": "https://bixie.ba"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "BIXIE",
+    "url": "https://bixie.ba",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://bixie.ba/og-image.png"
+    }
+  },
+  "inLanguage": "bs"
+}
+</script>
+</head>
+<body>
+<nav class="sticky top-0 z-50 border-b border-gray-800/50 bg-[#0a0f1c]/95 backdrop-blur-xl">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+  <a href="/" class="flex items-center gap-3"><img src="/images/logo/bixie-logo.png" alt="BIXIE" style="height:32px"></a>
+  <div class="hidden md:flex items-center gap-6">
+    <div class="relative group">
+      <a href="/services/crm" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">CRM ▾</a>
+      <div class="absolute top-full left-0 mt-2 w-56 bg-[#1a1f2e] border border-gray-800 rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 py-2">
+        <a href="/services/crm" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Pregled</a>
+        <a href="/services/crm#bitrix24" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Bitrix24</a>
+        <a href="/services/crm#zoho" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Zoho CRM</a>
+        <a href="/services/crm#pipedrive" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Pipedrive</a>
+        <a href="/services/crm#hubspot" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">HubSpot</a>
+        <a href="/services/crm#salesforce" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Salesforce</a>
+      </div>
+    </div>
+    <div class="relative group">
+      <a href="/services/ai-agents" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">AI ▾</a>
+      <div class="absolute top-full left-0 mt-2 w-56 bg-[#1a1f2e] border border-gray-800 rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 py-2">
+        <a href="/services/ai-agents" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">AI Agenti & Automatizacija</a><a href="/services/ai-servisi" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">AI Servisi — kompletna implementacija</a><a href="/ai-audit" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Besplatna AI procjena</a>
+        <a href="/ai-bootcamp" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">AI Bootcamp za firme</a>
+        <a href="/services/ai-agents#licence" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">AI Licence</a>
+        <a href="/open-source-infra" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Open Source Infrastruktura</a>
+      </div>
+    </div>
+    <div class="relative group">
+      <a href="/services" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">Usluge ▾</a>
+      <div class="absolute top-full left-0 mt-2 w-56 bg-[#1a1f2e] border border-gray-800 rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 py-2">
+        <a href="/services" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Pregled svih usluga</a>
+        <a href="/services/crm" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">CRM Rješenja</a>
+        <a href="/services/ai-agents" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">AI Agenti</a>
+        <a href="/services/rpa" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">RPA Automatizacija</a>
+        <a href="/open-source-infra" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Open Source Infrastruktura</a>
+        <a href="/ai-providers" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">AI Licence</a>
+        <a href="/services/digital-transformation" class="block px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-[#00736a]/10 transition-colors">Digitalna Transformacija</a>
+      </div>
+    </div>
+    <a href="/ai-providers" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">Licence</a>
+    <a href="/about" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">O nama</a><a href="/karijera" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">Karijera</a>
+    <a href="/blog" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">Blog</a>
+    <a href="/contact" class="bg-[#00736a] hover:bg-[#008a7f] text-white px-5 py-2 rounded-lg text-sm font-medium transition-all hover:scale-95">Zatražite ponudu</a>
+  </div>
+  <button class="hamburger md:hidden" onclick="toggleMobile()"><span></span><span></span><span></span></button>
+</div>
+<div id="mobileMenu" class="mobile-menu">
+<div class="mobile-label">CRM</div>
+<a href="/services/crm" class="block py-2 text-sm text-gray-400 hover:text-white">Pregled CRM usluga</a>
+<a href="/services/crm#bitrix24" class="block py-2 text-sm text-gray-400 hover:text-white">Bitrix24</a>
+<a href="/services/crm#zoho" class="block py-2 text-sm text-gray-400 hover:text-white">Zoho CRM</a>
+<a href="/services/crm#pipedrive" class="block py-2 text-sm text-gray-400 hover:text-white">Pipedrive</a>
+<a href="/services/crm#hubspot" class="block py-2 text-sm text-gray-400 hover:text-white">HubSpot</a>
+<a href="/services/crm#salesforce" class="block py-2 text-sm text-gray-400 hover:text-white">Salesforce</a>
+<div class="mobile-label mt-3">AI</div>
+<a href="/services/ai-agents" class="block py-2 text-sm text-gray-400 hover:text-white">AI Agenti i Automatizacija</a><a href="/services/ai-servisi" class="block py-2 text-sm text-gray-400 hover:text-white">AI Servisi — kompletna implementacija</a><a href="/ai-audit" class="block py-2 text-sm text-gray-400 hover:text-white">Besplatna AI procjena</a>
+<a href="/ai-bootcamp" class="block py-2 text-sm text-gray-400 hover:text-white">AI Bootcamp za firme</a>
+<a href="/services/ai-agents#licence" class="block py-2 text-sm text-gray-400 hover:text-white">AI Licence</a>
+<a href="/open-source-infra" class="block py-2 text-sm text-gray-400 hover:text-white">Open Source Infrastruktura</a>
+<a href="/services" class="block py-2 mt-2 text-sm text-gray-400 hover:text-white">Sve usluge</a>
+<a href="/about" class="block py-2 text-sm text-gray-400 hover:text-white">O nama</a><a href="/karijera" class="block py-2 text-sm text-gray-400 hover:text-white">Karijera</a>
+<a href="/blog" class="block py-2 text-sm text-gray-400 hover:text-white">Blog</a>
+<a href="/contact" class="block mt-3 bg-[#00736a] text-white px-5 py-3 rounded-lg text-sm font-medium text-center">Zatražite ponudu</a>
+</div>
+</nav>
+
+<section class="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+<a href="/blog" class="text-gray-500 hover:text-white text-sm mb-6 inline-block transition-colors">← Nazad na blog</a>
+<div class="mb-8">
+<span class="tag">Vodiči</span>
+<h1 style="font-size:2rem;font-weight:600;color:#f0f2f4;letter-spacing:-0.5px;line-height:1.2;margin-top:12px;margin-bottom:8px">Nabavka AI licenci u javnom sektoru: šta mora pisati u specifikaciji</h1>
+<div class="text-sm" style="color:#4b5563">11. Decembar 2026 · BIXIE Team · 3 min čitanja</div>
+</div>
+<div class="blog-content">
+<p class="text-gray-300 mb-4">Kod nabavke AI licenci najčešća greška nije cijena. Greška je specifikacija koja traži „AI alat" bez ijednog mjerljivog zahtjeva — i onda institucija dobije pet ponuda koje se ne mogu uporediti, ili dobije alat koji ne smije koristiti za posao zbog kojeg ga je kupila.</p>
+<p class="text-gray-300 mb-4">Kratak odgovor: specifikacija mora opisati uslugu, podatke, administraciju i izlaz. Model je posljednja stavka, jer se mijenja brže od ugovora.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Šta institucija stvarno kupuje</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4">Ne kupuje se pristup modelu. Kupuje se:</p>
+<ul class="list-disc pl-6 mb-4 text-gray-300">
+<li class="mb-2">pravo korištenja alata za definisan broj korisnika</li>
+<li class="mb-2">obrada podataka u skladu sa propisima</li>
+<li class="mb-2">administracija naloga i podrška</li>
+<li class="mb-2">kontinuitet rada i izlaz na kraju ugovora</li>
+</ul>
+<p class="text-gray-300 mb-4">Ako specifikacija ovo ne pokriva, ponude će se razlikovati upravo u stavkama koje instituciji trebaju.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Obavezni elementi specifikacije</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4"><strong>1. Predmet i obim.</strong> Broj korisnika, trajanje, dinamika uvođenja. Ne „do 100 korisnika", nego tačan broj i način dodavanja.</p>
+<p class="text-gray-300 mb-4"><strong>2. Namjena.</strong> Za koje poslove se alat koristi: obrada predmeta, sažimanje akata, priprema odgovora, analiza podataka. Namjena određuje koju vrstu zaštite tražite.</p>
+<p class="text-gray-300 mb-4"><strong>3. Podaci i obrada.</strong> Gdje se obrađuju, da li se koriste za treniranje, ko je obrađivač, koji je pravni osnov, kako se rješava izlaz. Ovo mora biti u ponudi, ne u marketing materijalu.</p>
+<p class="text-gray-300 mb-4"><strong>4. Administracija.</strong> Ko dodaje i uklanja korisnike, kako se dokazuje ko je šta radio, kako se postupa kada zaposleni napusti instituciju.</p>
+<p class="text-gray-300 mb-4"><strong>5. Podrška.</strong> Kome se institucija obraća, u kom roku i na kom jeziku. Podrška samo na engleskom je za mnoge institucije stvarna prepreka.</p>
+<p class="text-gray-300 mb-4"><strong>6. Izlaz.</strong> Šta se dešava sa podacima i istorijom na kraju ugovora, u kom formatu se izvoze i u kom roku se brišu.</p>
+<p class="text-gray-300 mb-4"><strong>7. Dokazi.</strong> Tražite dokumente, ne izjave: potvrdu statusa partnera, DPA, opis mjera zaštite, dokaz o registraciji.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Kriteriji za ocjenu</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4">Cijena ne smije biti jedini kriterij. Razumna podjela je:</p>
+<ul class="list-disc pl-6 mb-4 text-gray-300">
+<li class="mb-2">40 do 50 posto — cijena ukupne vrijednosti ugovora</li>
+<li class="mb-2">20 do 30 posto — kvalitet rješenja i podrške</li>
+<li class="mb-2">15 do 20 posto — sigurnost i obrada podataka</li>
+<li class="mb-2">10 do 15 posto — iskustvo i reference</li>
+</ul>
+<p class="text-gray-300 mb-4">Ako je cijena 90 posto, institucija kupuje najjeftinije obećanje.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Šta ne pisati</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<ul class="list-disc pl-6 mb-4 text-gray-300">
+<li class="mb-2">„najnoviji model na tržištu" — nemjerljivo i zastarijeva</li>
+<li class="mb-2">„neograničeno korištenje" — ne postoji kod API-ja</li>
+<li class="mb-2">„potpuna zaštita podataka" — ne može se garantovati</li>
+<li class="mb-2">„ispunjavanje svih zakonskih uslova" — bez naznake kojih</li>
+</ul>
+<p class="text-gray-300 mb-4">Svaka od ovih formulacija vraća se kao problem u realizaciji.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Provjera ponuđača</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4">Prije ocjene provjerite:</p>
+<ul class="list-disc pl-6 mb-4 text-gray-300">
+<li class="mb-2">da li je ponuđač registrovan za djelatnost</li>
+<li class="mb-2">da li ima status koji tvrdi (partner, reseller, distributer — to nisu iste stvari)</li>
+<li class="mb-2">da li može izdati domaći račun i prateću dokumentaciju</li>
+<li class="mb-2">da li ima referentne instalacije i kontakt osobu</li>
+<li class="mb-2">da li podrška govori jezik institucije</li>
+</ul>
+<p class="text-gray-300 mb-4">Kod statusa partnera budite precizni u specifikaciji: „registrovani partner" i „ovlašteni distributer" nisu isto, a razlika je u tome ko može šta da proda i podrži.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Realizacija nije kraj</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4">Nabavka se često završi potpisom, a problemi počinju uvođenjem. Zato u ugovor stavite:</p>
+<ul class="list-disc pl-6 mb-4 text-gray-300">
+<li class="mb-2">plan uvođenja sa rokovima</li>
+<li class="mb-2">obuku za administratore</li>
+<li class="mb-2">period prilagođavanja i pravo na ispravke</li>
+<li class="mb-2">način mjerenja korištenja</li>
+<li class="mb-2">uslove za izmjenu obima</li>
+</ul>
+<p class="text-gray-300 mb-4">Bez toga institucija ima licence koje stoje neiskorištene — i objašnjenje koje nije lako napisati.</p>
+<h2 class="text-3xl font-bold text-white mt-10 mb-4">Česta pitanja</h2 class="text-3xl font-bold text-white mt-10 mb-4">
+<p class="text-gray-300 mb-4"><strong>Može li se tražiti konkretan model?</strong> Može, ali onda se sužava konkurencija i rizikujete da tražite nešto što za godinu ne postoji u tom obliku. Bolje je tražiti funkcionalnost i kvalitet.</p>
+<p class="text-gray-300 mb-4"><strong>Da li je potreban DPA?</strong> Da, ako se obrađuju lični podaci. Bez njega institucija preuzima rizik koji ne može pokriti.</p>
+<p class="text-gray-300 mb-4"><strong>Šta ako ponuđač nije direktni provajder?</strong> To je uobičajeno. Tada specifikacija mora tražiti dokaz da ponuđač može isporučiti licence i podršku.</p>
+<p class="text-gray-300 mb-4"><strong>Kako provjeriti da alat radi?</strong> Tražite pilot sa definisanim zadacima i mjerenjem prije kupovine cijelog obima.</p>
+<p class="text-gray-300 mb-4">Dobra specifikacija ne štiti od svih rizika, ali sprječava najgori: da se potroši budžet na alat koji institucija ne smije koristiti.</p>
+</div>
+</section>
+
+<footer>
+<div class="max-w-6xl mx-auto" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;padding:48px 24px">
+<div><a href="/" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-size:16px;font-weight:600;color:#f0f2f4;margin-bottom:14px"><img src="/images/logo/bixie-logo.png" alt="BIXIE" style="height:28px"></a><p style="font-size:14px;color:#6b7280;line-height:1.6">CRM, AI Agenti i Digitalna Transformacija za vasu firmu.</p></div>
+<div><h4 style="color:#f0f2f4;font-size:14px;font-weight:600;margin-bottom:12px">Usluge</h4><a href="/services/crm" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">CRM Rjesenja</a><a href="/services/ai-agents" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">AI Agenti</a><a href="/services/digital-transformation" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">Digitalna Transformacija</a><a href="/services/rpa" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">RPA i Automatizacija</a><a href="/ai-providers" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">AI Licence</a></div>
+<div><h4 style="color:#f0f2f4;font-size:14px;font-weight:600;margin-bottom:12px">Kompanija</h4><a href="/about" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">O nama</a><a href="/karijera" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">Karijera</a><a href="/blog" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">Blog</a><a href="/contact" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">Kontakt</a><a href="/privacy" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">Privacy Policy</a><a href="/ai-politika" style="display:block;font-size:14px;color:#6b7280;margin-bottom:8px;text-decoration:none">AI Politika</a></div>
+<div><h4 style="color:#f0f2f4;font-size:14px;font-weight:600;margin-bottom:12px">Kontakt</h4><p style="font-size:14px;color:#6b7280;margin-bottom:8px">hello@bixie.ba</p><p style="font-size:14px;color:#6b7280;margin-bottom:8px">033 922 622</p><p style="font-size:14px;color:#6b7280;line-height:1.6">Maglajska 1, 71000 Sarajevo</p></div>
+</div>
+<div style="border-top:1px solid #1e293b;padding:24px;text-align:center;font-size:14px;color:#4b5563">2026 BIXIE. All rights reserved.</div>
+</footer>
+
+<script>
+function toggleMobile() { document.getElementById("mobileMenu").classList.toggle("open"); }
+</script>
+</body>
+</html>
